@@ -1,1 +1,1 @@
-A new Purpur generator plugin!
+Minecraft 1.21.11 support.
