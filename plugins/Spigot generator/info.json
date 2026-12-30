@@ -1,0 +1,23 @@
+{
+"id": "spigot-generator",
+"name": "Spigot Generator",
+"desc": "Adds Spigot generator to your MCreator",
+"url": "https://mcreator.net/plugin/123186/spigot-1214-generator",
+"icon_url": "https://cdn.mcreator.net/sites/default/files/images/plugins/20260603/SpigotGenerator3.png",
+"body": "This plugin adds a new Spigot generator to your MCreator.\n\n### Important Information:\n⚠️ Back up your workspace before updating to a newer version of the plugin.\n⚠️ This plugin was not developed by the MCreator team, so use at your own risk\n⚠️ This project was based on Goldorion's Spigot generator and ported to other versions of Minecraft.\n\n### License:\nLicensed under the GNU General Public License version 3 (GPLv3) * Mods created with this tool may be closed-source and/or distributed with a different license.\n\nAppropriate credit must be provided to the creators and maintainers of this software.\nForked versions of this software must be distributed under the same license as this with attribution if distributed.\nChanges must be stated if any modified works are to be distributed.\nUnder no circumstances can you state that the original creator endorses modified works.",
+"versions": [
+{
+"name": "Spigot Generator 1.21.1 - 1.21.6",
+"date": "02.06.2026",
+"download_url": "https://mcreator.net/plugin/123186/spigot-1214-generator"
+},
+{
+"name": "Spigot Generator Patch",
+"date": "23.05.2026",
+"download_url": "https://mcreator.net/plugin/123186/spigot-1214-generator"
+}
+],
+"gallery": [
+"https://cdn.mcreator.net/sites/default/files/images/plugins/20260603/SpigotGenerator3.png"
+]
+}
