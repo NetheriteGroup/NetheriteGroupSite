@@ -1,1 +1,1 @@
-New Minecraft versions for 2026.2 and 2026.3
+Minecraft 1.21.11 support.
