@@ -1,0 +1,18 @@
+{
+"id": "purpur-generator",
+"name": "Purpur Generator",
+"desc": "Adds Purpur generator to your MCreator",
+"url": "ВСТАВЬ_ССЫЛКУ_НА_ПЛАГИН_ЗДЕСЬ",
+"icon_url": "https://cdn.mcreator.net/sites/default/files/images/plugins/20261223/Purpur.jpg",
+"body": "This plugin adds a new Purpur generator to your MCreator.\n\n### Important Information:\n⚠️ Back up your workspace before updating to a newer version of the plugin.\n⚠️ This plugin was not developed by the MCreator team, so use at your own risk\n⚠️ Purpur is not officially supported by MCreator, so plugin can be unstable\n⚠️ This project was based on Goldorion's Paper generator and ported to other versions of Minecraft.\nLink to original project: ВСТАВЬ_ССЫЛКУ_НА_ОРИГИНАЛ_ЗДЕСЬ\n\n### License:\n- Licensed under the GNU General Public License version 3 (GPLv3) * Mods created with this tool may be closed-source and/or distributed with a different license.\n- Appropriate credit must be provided to the creators and maintainers of this software.\n- Forked versions of this software must be distributed under the same license as this with attribution if distributed.\n- Changes must be stated if any modified works are to be distributed.\n- Under no circumstances can you state that the original creator endorses modified works.",
+"versions": [
+{
+"name": "Purpur Generator Release",
+"date": "23.12.2026",
+"download_url": "ВСТАВЬ_ССЫЛКУ_НА_ПЛАГИН_ЗДЕСЬ"
+}
+],
+"gallery": [
+"https://cdn.mcreator.net/sites/default/files/images/plugins/20261223/Purpur.jpg"
+]
+}
